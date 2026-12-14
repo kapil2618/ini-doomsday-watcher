@@ -1,0 +1,5 @@
+.env
+watcher-state.json
+watcher-state.json.tmp
+__pycache__/
+*.pyc

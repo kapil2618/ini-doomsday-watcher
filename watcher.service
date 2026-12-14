@@ -1,0 +1,15 @@
+[Unit]
+Description=iNi Cinemas QBox Butwal showtime watcher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/run/media/kapil/Data/Projects/ini-watcher
+ExecStart=/usr/bin/python3 /run/media/kapil/Data/Projects/ini-watcher/watcher.py
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target
